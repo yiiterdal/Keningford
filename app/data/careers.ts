@@ -55,14 +55,20 @@ export const careerPartners: CareerPartner[] = [
   {
     name: 'Tuna Yilar',
     title: 'Managing Partner',
-    bio: 'Co-leads strategic advisory, marketing, and financial advisory for growth-stage and established companies.',
+    bio: 'Founder and Managing Partner. Co-leads strategic, marketing, and financial advisory for growth-stage and established companies, with direct senior involvement on every mandate from origination through close.',
     imageUrl: '/images/team/tuna-yilar.jpg',
   },
   {
     name: 'Yigit Erdal',
     title: 'Managing Partner',
-    bio: 'Leads cross-border M&A and private capital advisory for US and European family offices and founders.',
+    bio: 'Managing Partner focused on cross-border M&A and private capital advisory. Works with US and European family offices and founders on capital raises, strategic sales, and partner introductions across jurisdictions.',
     imageUrl: '/images/team/yigit-erdal.jpg',
+  },
+  {
+    name: 'Simon Lafrance',
+    title: 'Advisory Board Member',
+    bio: 'Two decades advising leaders internationally on strategy, finance, geopolitics, crisis management, and governance. Supports institutional capital access and strategic positioning, with a focus on natural resources, infrastructure, and critical minerals.',
+    imageUrl: '/images/team/simon-lafrance.jpg',
   },
   {
     name: 'Adam Thompson',

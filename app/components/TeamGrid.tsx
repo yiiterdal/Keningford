@@ -40,30 +40,31 @@ function TeamCard({ member }: { member: CareerPartner }) {
   );
 }
 
+function chunkMembers<T>(items: T[], size: number): T[][] {
+  const rows: T[][] = [];
+  for (let i = 0; i < items.length; i += size) {
+    rows.push(items.slice(i, i + size));
+  }
+  return rows;
+}
+
 export default function TeamGrid({ members }: TeamGridProps) {
-  const topRow = members.slice(0, 4);
-  const bottomRow = members.slice(4);
+  const perRow = members.length % 4 === 0 ? 4 : members.length % 3 === 0 ? 3 : 4;
+  const rows = chunkMembers(members, perRow);
+  const rowClassName =
+    perRow === 4
+      ? 'grid grid-cols-1 items-stretch gap-3 sm:grid-cols-2 xl:grid-cols-4'
+      : 'mx-auto grid w-full grid-cols-1 items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:w-[calc(75%-0.1875rem)]';
 
   return (
     <div className="space-y-3">
-      <div className="grid grid-cols-1 items-stretch gap-3 sm:grid-cols-2 xl:grid-cols-4">
-        {topRow.map((member) => (
-          <TeamCard key={member.name} member={member} />
-        ))}
-      </div>
-      {bottomRow.length > 0 && (
-        <div
-          className={
-            bottomRow.length >= 4
-              ? 'grid grid-cols-1 items-stretch gap-3 sm:grid-cols-2 xl:grid-cols-4'
-              : 'mx-auto grid w-full grid-cols-1 items-stretch gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:w-[calc(75%-0.1875rem)]'
-          }
-        >
-          {bottomRow.map((member) => (
+      {rows.map((row, index) => (
+        <div key={index} className={rowClassName}>
+          {row.map((member) => (
             <TeamCard key={member.name} member={member} />
           ))}
         </div>
-      )}
+      ))}
     </div>
   );
 }
