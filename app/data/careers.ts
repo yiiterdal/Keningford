@@ -67,7 +67,7 @@ export const careerPartners: CareerPartner[] = [
   {
     name: 'Simon Lafrance',
     title: 'Advisory Board Member',
-    bio: 'Two decades advising leaders internationally on strategy, finance, geopolitics, crisis management, and governance. Supports institutional capital access and strategic positioning, with a focus on natural resources, infrastructure, and critical minerals.',
+    bio: 'Two decades advising leaders internationally on strategy, finance, geopolitics, influence, crisis management, governance and data intelligence. Also investor, corporate administrator and philanthropist. Solicited by boards, C-suites, governments, money managers and families in business, including for his expert network.',
     imageUrl: '/images/team/simon-lafrance.jpg',
   },
   {
