@@ -54,6 +54,36 @@ export default function InsightsPage() {
 
       {featuredReport && <FeaturedReportSection report={featuredReport} />}
 
+      <section className="bg-white py-24 md:py-32">
+        <div className="container mx-auto px-6 md:px-8">
+          <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-7">
+              <p className="mb-6 inline-flex items-center gap-2.5 border border-navy/10 bg-[#eef1f5] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-navy md:text-[11px]">
+                <span className="h-1.5 w-1.5 shrink-0 bg-[#BF9B5F]" aria-hidden />
+                Research Library
+              </p>
+              <h2 className="max-w-[640px] font-sans text-[2rem] font-medium leading-[1.083] tracking-[-0.0225em] text-navy md:text-[2.5rem] lg:text-[3rem]">
+                White papers for boards. Process maps for founders.
+              </h2>
+            </div>
+            <div className="lg:col-span-5">
+              <p className="max-w-md text-base leading-[1.5] tracking-[-0.01em] text-gray-500">
+                Downloadable research on capital formation, and practical guides that walk through how institutional
+                raises actually run - from readiness through close.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link href="/reports" className={outlineButton}>
+                  Browse reports <span aria-hidden>→</span>
+                </Link>
+                <Link href="/raise-readiness" className={outlineButton}>
+                  Raise readiness diagnostic <span aria-hidden>→</span>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {featuredGuide && <FeaturedGuideSection guide={featuredGuide} />}
 
       <section className="bg-white py-24 md:py-32">
