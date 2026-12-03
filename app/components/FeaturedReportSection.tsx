@@ -15,8 +15,7 @@ interface FeaturedReportSectionProps {
 export default function FeaturedReportSection({ report }: FeaturedReportSectionProps) {
   const reportHref = `/reports/${report.slug}`;
   const takeaways = report.featuredTakeaways?.slice(0, 3) ?? [];
-  // Prefer a darker full-bleed plate for the featured band; report cards use a brighter crop.
-  const coverImage = '/images/bands/executive-view-v2.jpg';
+  const coverImage = '/images/bands/nyc-sunset-v2.jpg';
 
   return (
     <section className="relative min-h-[70vh] overflow-hidden md:min-h-[78vh]">

@@ -73,8 +73,8 @@ Compiled from Jefferies, Carta, Goodwin, Nasdaq Private Market and related marke
     sector: 'Cross-Sector',
     pages: 8,
     pdfUrl: '/reports/taking-chips-off-the-table-founder-liquidity-2026.pdf',
-    imageUrl: '/images/home/why-executive-hq.jpg',
-    imageAlt: 'Executive reviewing capital and liquidity options',
+    imageUrl: '/images/editorial/global-reach-hq.jpg',
+    imageAlt: 'City skyline reflecting on the water at dusk',
   },
   {
     slug: 'q4-2026-imperative',
