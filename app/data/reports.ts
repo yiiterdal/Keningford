@@ -1,5 +1,3 @@
-import { pexelsSrc, unsplashSrc } from '../lib/image-utils';
-
 export type ReportType = 'Market Outlook' | 'Sector Primer' | 'Capital Markets Review' | 'White Paper';
 
 export type ReportSector =
@@ -18,6 +16,8 @@ export interface ReportItem {
   sourcePdf?: boolean;
   /** Pages pre-rendered to `<pdf path without .pdf>/page-NN.jpg` for the on-page reader. */
   readerPages?: number;
+  /** Optional takeaways shown on the Insights featured research band. */
+  featuredTakeaways?: string[];
   date: string;
   type: ReportType;
   sector: ReportSector;
@@ -27,9 +27,55 @@ export interface ReportItem {
   imageAlt: string;
 }
 
-export const featuredReportSlug = 'q4-2026-imperative';
+export const featuredReportSlug = 'taking-chips-off-the-table-founder-liquidity-2026';
 
 export const reports: ReportItem[] = [
+  {
+    slug: 'taking-chips-off-the-table-founder-liquidity-2026',
+    title: 'Taking Chips Off the Table: Founder Liquidity Without a Full Exit',
+    excerpt:
+      'Secondaries, tender offers, minority recapitalisations and dividend recaps: how founders and owners can diversify personal wealth while keeping control and upside.',
+    summary: `Many founders are paper-rich and cash-poor. A business that took fifteen years to build may represent 80% or more of the owner's net worth, illiquid and concentrated in a single company, sector and set of risks. The traditional answer was to sell the company. Today, founders have a much wider set of tools to take some money off the table while keeping control, a role in the business and a share of future growth.
+
+The market for those tools is deep. Global secondary market volume reached a record $118 billion in the first half of 2026, up 15% from a year earlier, according to Jefferies. Tender-offer transaction value administered on Carta rose 200% in the first half of 2026, to a four-year high.
+
+## Three conditions define founder liquidity at the end of 2026
+
+- Exits remain slow: IPO and M&A windows are selective, so companies stay private longer
+- Capital is available for partial stakes: secondary buyers, growth equity, family offices and private credit compete for non-control capital
+- Investors are more disciplined about founder payouts: broad employee tenders are viewed favourably; outsized founder-only sales are scrutinised
+
+## Recommendations
+
+- Venture-backed founders: pursue liquidity through structured, board-approved processes, ideally alongside employees, and sized to diversify rather than to exit
+- Owner-operators of profitable businesses: compare a minority recapitalisation, a dividend recap and a majority recap with rollover side by side before deciding to sell
+- Everyone: plan taxes, governance and the investor relationship first. The structure that maximises today's cheque is not always the one that maximises lifetime value
+
+## Inside the paper
+
+- The setup: concentrated wealth and delayed exits
+- Market data on secondaries, tenders and minority stakes
+- The liquidity toolkit and trade-offs by structure
+- Design, governance and tax considerations for boards
+
+## Methodology
+
+Compiled from Jefferies, Carta, Goodwin, Nasdaq Private Market and related market sources through November 2026. For informational purposes only; not investment, tax or legal advice.`,
+    featuredTakeaways: [
+      'Global secondary volume hit a record $118 billion in H1 2026, with full-year volume expected to reach $250 billion or more.',
+      'Carta tender-offer value rose 200% in H1 2026; most tenders priced at or above the last primary round.',
+      'Compare minority recaps, dividend recaps and tenders before defaulting to a full sale - control and upside are design choices.',
+    ],
+    sourcePdf: true,
+    readerPages: 8,
+    date: 'November 2026',
+    type: 'White Paper',
+    sector: 'Cross-Sector',
+    pages: 8,
+    pdfUrl: '/reports/taking-chips-off-the-table-founder-liquidity-2026.pdf',
+    imageUrl: '/images/home/why-executive-hq.jpg',
+    imageAlt: 'Executive reviewing capital and liquidity options',
+  },
   {
     slug: 'q4-2026-imperative',
     title: 'The Q4 Imperative: Why the Fourth Quarter Shapes Investment and M&A Outcomes',
@@ -69,8 +115,8 @@ Based on PitchBook research and news data from 2012 to September 2026, plus LCD 
     sector: 'Cross-Sector',
     pages: 12,
     pdfUrl: '/reports/q4-2026-imperative.pdf',
-    imageUrl: unsplashSrc('photo-1554224155-6726b3ff858f'),
-    imageAlt: 'Financial district skyline at year-end',
+    imageUrl: '/images/editorial/capabilities-hero-hq.jpg',
+    imageAlt: 'Skyline view across the financial district',
   },
   {
     slug: 'q2-2026-energy-infrastructure-ma-outlook',
@@ -134,10 +180,8 @@ Findings draw on proprietary deal tracking, lender dialogue, and sponsor intervi
     sector: 'Energy & Infrastructure',
     pages: 24,
     pdfUrl: '/reports/q2-2026-energy-infrastructure-ma-outlook.pdf',
-    imageUrl: pexelsSrc(
-      'https://images.pexels.com/photos/159397/solar-panel-array-power-sun-electricity-159397.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop',
-    ),
-    imageAlt: 'Solar panels at an energy infrastructure facility',
+    imageUrl: '/images/home/case-construction-hq.jpg',
+    imageAlt: 'Infrastructure and project site under review',
   },
   {
     slug: 'h1-2026-middle-market-capital-markets-review',
@@ -200,10 +244,8 @@ Based on observed mandates, investor conversations, and market data through Marc
     sector: 'Cross-Sector',
     pages: 18,
     pdfUrl: '/reports/h1-2026-middle-market-capital-markets-review.pdf',
-    imageUrl: pexelsSrc(
-      'https://images.pexels.com/photos/7948058/pexels-photo-7948058.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop',
-    ),
-    imageAlt: 'Financial charts and market data on a display',
+    imageUrl: '/images/editorial/long-term-perspective-hq.jpg',
+    imageAlt: 'Aerial view of a financial district at dusk',
   },
   {
     slug: '2026-biotech-life-sciences-financing-landscape',
@@ -269,10 +311,8 @@ Compiled from sector mandates, investor feedback, and public market comparables 
     sector: 'Technology & Life Sciences',
     pages: 20,
     pdfUrl: '/reports/2026-biotech-life-sciences-financing-landscape.pdf',
-    imageUrl: pexelsSrc(
-      'https://images.pexels.com/photos/2280549/pexels-photo-2280549.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop',
-    ),
-    imageAlt: 'Scientist working in a biotechnology laboratory',
+    imageUrl: '/images/home/case-lab-hq.jpg',
+    imageAlt: 'Clinical and laboratory team reviewing research materials',
   },
   {
     slug: 'healthcare-ai-equity-trajectory-2026',
@@ -321,10 +361,8 @@ Compiled from sector mandates, investor conversations, and public market compara
     sector: 'Technology & Life Sciences',
     pages: 16,
     pdfUrl: '/reports/healthcare-ai-equity-trajectory-2026.pdf',
-    imageUrl: pexelsSrc(
-      'https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop',
-    ),
-    imageAlt: 'Healthcare technology and clinical systems',
+    imageUrl: '/images/home/advisory-ma-hq.jpg',
+    imageAlt: 'Advisor in discussion on healthcare and technology mandates',
   },
   {
     slug: 'founder-liquidity-secondary-tender-structures-2026',
@@ -373,9 +411,7 @@ Based on observed mandates and market practice through Q2 2026. For informationa
     sector: 'Cross-Sector',
     pages: 14,
     pdfUrl: '/reports/founder-liquidity-secondary-tender-structures-2026.pdf',
-    imageUrl: pexelsSrc(
-      'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop',
-    ),
+    imageUrl: '/images/home/advisory-capital-hq.jpg',
     imageAlt: 'Board and management reviewing shareholder liquidity planning',
   },
 ];
