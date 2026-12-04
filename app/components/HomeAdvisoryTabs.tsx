@@ -28,8 +28,8 @@ const tabs = [
       },
     ],
     href: '/capabilities/capital-raising',
-    image: '/images/bands/nyc-night-v2.jpg',
-    imageAlt: 'Night city skyline with illuminated towers across the water',
+    image: '/images/home/advisory-capital-hq.jpg',
+    imageAlt: 'Hand pointing at a printed schedule of figures posted on a glass panel',
     imagePosition: 'center',
   },
   {
