@@ -411,8 +411,8 @@ Based on observed mandates and market practice through Q2 2026. For informationa
     sector: 'Cross-Sector',
     pages: 14,
     pdfUrl: '/reports/founder-liquidity-secondary-tender-structures-2026.pdf',
-    imageUrl: '/images/home/advisory-capital-hq.jpg',
-    imageAlt: 'Board and management reviewing shareholder liquidity planning',
+    imageUrl: '/images/bands/nyc-night-v2.jpg',
+    imageAlt: 'Night city skyline with illuminated towers across the water',
   },
 ];
 
