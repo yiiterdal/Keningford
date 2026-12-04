@@ -15,7 +15,7 @@ interface FeaturedReportSectionProps {
 export default function FeaturedReportSection({ report }: FeaturedReportSectionProps) {
   const reportHref = `/reports/${report.slug}`;
   const takeaways = report.featuredTakeaways?.slice(0, 3) ?? [];
-  const coverImage = '/images/bands/nyc-sunset-v2.jpg';
+  const coverImage = GUIDE_HERO_IMAGE;
 
   return (
     <section className="relative min-h-[70vh] overflow-hidden md:min-h-[78vh]">
