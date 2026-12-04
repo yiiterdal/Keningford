@@ -361,8 +361,8 @@ Compiled from sector mandates, investor conversations, and public market compara
     sector: 'Technology & Life Sciences',
     pages: 16,
     pdfUrl: '/reports/healthcare-ai-equity-trajectory-2026.pdf',
-    imageUrl: '/images/home/advisory-ma-hq.jpg',
-    imageAlt: 'Advisor in discussion on healthcare and technology mandates',
+    imageUrl: '/images/bands/towers-lit-v2.jpg',
+    imageAlt: 'Illuminated glass office towers at night in a financial district',
   },
   {
     slug: 'founder-liquidity-secondary-tender-structures-2026',

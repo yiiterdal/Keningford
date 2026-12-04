@@ -119,12 +119,12 @@ export default function WhyItWorks() {
           <div ref={imageAnimation.ref} style={imageAnimation.style} className="relative lg:col-span-7">
             <div className="relative aspect-[4/3] overflow-hidden bg-[#eef1f5] md:aspect-[5/4]">
               <Image
-                src="/images/editorial/long-term-perspective-hq.jpg"
-                alt="Modern glass-walled office corridor with warm lighting"
+                src="/images/editorial/capabilities-hero-hq.jpg"
+                alt="Manhattan skyline at golden hour with One Vanderbilt and Empire State Building"
                 fill
                 sizes="(min-width: 1024px) 60vw, 100vw"
                 quality={IMAGE_QUALITY}
-                className="object-cover object-center"
+                className="object-cover object-[center_35%]"
               />
             </div>
             <blockquote className="absolute bottom-0 left-0 max-w-[22rem] bg-white px-6 py-5 shadow-[0_16px_40px_-20px_rgba(11,20,38,0.35)] md:px-7 md:py-6">

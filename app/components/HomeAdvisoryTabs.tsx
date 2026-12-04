@@ -28,8 +28,8 @@ const tabs = [
       },
     ],
     href: '/capabilities/capital-raising',
-    image: '/images/home/advisory-capital-hq.jpg',
-    imageAlt: 'Hand pointing at a printed schedule of figures posted on a glass panel',
+    image: '/images/bands/nyc-night-v2.jpg',
+    imageAlt: 'Night city skyline with illuminated towers across the water',
     imagePosition: 'center',
   },
   {
@@ -52,9 +52,9 @@ const tabs = [
       },
     ],
     href: '/capabilities/mergers-acquisitions',
-    image: '/images/home/advisory-ma-hq.jpg',
-    imageAlt: 'Executive in a dark suit seated in a sunlit office lounge',
-    imagePosition: 'center 40%',
+    image: '/images/bands/towers-lit-v2.jpg',
+    imageAlt: 'Illuminated glass office towers at night in a financial district',
+    imagePosition: 'center',
   },
   {
     id: 'strategic-advisory',
@@ -76,9 +76,9 @@ const tabs = [
       },
     ],
     href: '/capabilities/strategic-advisory',
-    image: '/images/home/advisory-strategic-hq.jpg',
-    imageAlt: 'Advisor working on a laptop in a quiet office lounge',
-    imagePosition: 'center 45%',
+    image: '/images/bands/office-windows-v2.jpg',
+    imageAlt: 'Lit office floors seen through a glass tower facade at night',
+    imagePosition: 'center',
   },
 ];
 
