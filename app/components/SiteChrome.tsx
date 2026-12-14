@@ -6,7 +6,7 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import TextRevealProvider from './TextRevealProvider';
 
-const CHROMELESS_PREFIXES = ['/energycite-onboarding-form'];
+const CHROMELESS_PREFIXES = ['/energycite-onboarding-form', '/schedule'];
 
 export default function SiteChrome({ children }: { children: ReactNode }) {
   const pathname = usePathname();

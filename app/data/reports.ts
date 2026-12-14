@@ -27,9 +27,57 @@ export interface ReportItem {
   imageAlt: string;
 }
 
-export const featuredReportSlug = 'taking-chips-off-the-table-founder-liquidity-2026';
+export const featuredReportSlug = 'selling-to-a-serial-acquirer-2026';
 
 export const reports: ReportItem[] = [
+  {
+    slug: 'selling-to-a-serial-acquirer-2026',
+    title: 'Selling to a Serial Acquirer: How Founders Capture the Value They Create',
+    excerpt:
+      'Private equity platforms and acquisitive strategics are the most active buyers of lower-middle-market companies. How sellers can understand the buyer\'s math, create competition and negotiate terms that protect the price.',
+    summary: `For owners of lower-middle-market businesses, the most likely buyer is no longer a single strategic competitor or a first-time private equity investor. It is a serial acquirer: a private-equity-backed platform executing a buy-and-build strategy, or a corporate that grows by acquiring a steady stream of smaller companies. Add-on acquisitions made up more than half of global private equity deal count in the first half of 2026, according to Preqin, and 54.2% of U.S. private equity deals in the first quarter, according to Dakota.
+
+Serial acquirers are experienced, efficient and often generous on headline price. They are also far more practised at negotiating than the sellers they buy from. The typical lower-middle-market deal traded at about 7.0x EBITDA in 2Q26, according to GF Data, while the acquirer's own business is frequently valued at a much higher multiple. The difference, together with synergies, is the value the buyer creates by acquiring the business, and the core of the seller's negotiating leverage.
+
+## Three conditions define the market for sellers at the end of 2026
+
+- Buy-and-build dominates: private equity sponsors rely on add-ons to deploy capital and grow platforms
+- Add-ons can command premiums: GF Data found add-ons valued above platform deals in most size ranges in 2025
+- Terms decide what the seller actually receives: earnouts, escrows, working-capital adjustments and rollover equity often matter as much as the headline multiple
+
+## Recommendations
+
+- Owners: understand the buyer's math. If your business is worth more inside the acquirer than on its own, price on that basis
+- Owners: never negotiate with a single serial acquirer. Even one credible alternative bidder changes price and terms
+- Owners and boards: negotiate structure as hard as price - cash at closing, earnout definitions, working capital, rollover rights and post-closing role
+
+## Inside the paper
+
+- The setup: experience asymmetry between serial buyers and one-time sellers
+- Add-on data and lower-middle-market valuation context
+- Multiple arbitrage, synergies and the buyer's math
+- Creating competition and limiting exclusivity
+- Earnouts, cash at closing and deal-term risk
+- A composite case and a 12-month outlook
+
+## Methodology
+
+Compiled from Preqin, Dakota, GF Data, SRS Acquiom and Seyfarth middle-market M&A sources through November 2026. For informational purposes only; not investment, tax or legal advice.`,
+    featuredTakeaways: [
+      'Add-ons made up more than half of global PE deal count in H1 2026, and 54.2% of U.S. PE deals in Q1.',
+      'Lower-middle-market deals averaged about 7.0x EBITDA in 2Q26 - while platforms are often valued at higher multiples.',
+      'Earnouts appear in about one in five private-target deals and, on average, pay about 21 cents per dollar of potential payout.',
+    ],
+    sourcePdf: true,
+    readerPages: 8,
+    date: 'November 2026',
+    type: 'White Paper',
+    sector: 'Cross-Sector',
+    pages: 8,
+    pdfUrl: '/reports/selling-to-a-serial-acquirer-2026.pdf',
+    imageUrl: '/images/bands/dusk-skyline-v2.jpg',
+    imageAlt: 'Modern glass towers at dusk with office lights coming on',
+  },
   {
     slug: 'taking-chips-off-the-table-founder-liquidity-2026',
     title: 'Taking Chips Off the Table: Founder Liquidity Without a Full Exit',

@@ -72,13 +72,20 @@ export default function CalEmbed({ calLink, minHeight = 640, className = '' }: C
     api('inline', {
       elementOrSelector: element,
       calLink,
-      config: { layout: 'month_view', theme: 'light' },
+      config: { layout: 'column_view', theme: 'light' },
     });
     api('ui', {
       theme: 'light',
-      layout: 'month_view',
-      hideEventTypeDetails: false,
-      cssVarsPerTheme: { light: { 'cal-brand': '#001f4d' } },
+      layout: 'column_view',
+      hideEventTypeDetails: true,
+      cssVarsPerTheme: {
+        light: {
+          'cal-brand': '#001f4d',
+          'cal-brand-emphasis': '#001530',
+          'cal-brand-text': '#ffffff',
+          'cal-brand-subtle': '#eef1f5',
+        },
+      },
     });
 
     return () => {

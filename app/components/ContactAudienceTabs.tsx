@@ -2,8 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
-import CalEmbed from './CalEmbed';
-import { getCalBookingUrl, getCalLink, isSchedulingEnabled } from '../lib/scheduling';
+import { getCalBookingUrl, isSchedulingEnabled } from '../lib/scheduling';
 import {
   contactAddressLine1,
   contactAddressLine2,
@@ -53,7 +52,6 @@ export default function ContactAudienceTabs() {
   const tabParam = searchParams.get('tab');
   const [activeTab, setActiveTab] = useState<ContactTab>('consultation');
   const showScheduling = isSchedulingEnabled();
-  const wide = activeTab === 'consultation' && showScheduling;
 
   useEffect(() => {
     if (isContactTab(tabParam)) {
@@ -98,7 +96,7 @@ export default function ContactAudienceTabs() {
         </div>
 
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-3 lg:grid-cols-12">
-          <div className={`bg-white p-8 md:p-10 ${wide ? 'lg:col-span-12' : 'lg:col-span-8'}`}>
+          <div className="bg-white p-8 md:p-10 lg:col-span-8">
             {activeTab === 'consultation' && (
               <div id="schedule" className="scroll-mt-28">
                 <h3 className={panelTitle}>Schedule a meeting</h3>
@@ -107,20 +105,26 @@ export default function ContactAudienceTabs() {
                   strategic advisory.
                 </p>
                 {showScheduling ? (
-                  <>
-                    <CalEmbed calLink={getCalLink()} minHeight={640} />
-                    <p className="mt-4 text-[13px] text-gray-500">
-                      Calendar not loading?{' '}
+                  <div className="border border-navy/[0.08] bg-[#f7f8fa] px-6 py-10 md:px-8">
+                    <p className="mb-6 max-w-xl text-[15px] leading-relaxed text-gray-600">
+                      Book a 30-minute call on our scheduling page - pick a time and receive an instant calendar
+                      confirmation.
+                    </p>
+                    <a href="/schedule" className={primaryButton}>
+                      Schedule a consultation →
+                    </a>
+                    <p className="mt-5 text-[13px] text-gray-500">
+                      Or{' '}
                       <a
                         href={getCalBookingUrl()}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="font-medium text-navy hover:underline"
                       >
-                        Open the booking page →
+                        open the calendar directly →
                       </a>
                     </p>
-                  </>
+                  </div>
                 ) : (
                   <div className="bg-[#f0f0f0] px-6 py-10 text-center">
                     <p className="mb-4 text-[15px] leading-relaxed text-gray-600">
@@ -178,11 +182,11 @@ export default function ContactAudienceTabs() {
             )}
           </div>
 
-          <aside className={`flex flex-col bg-white p-8 md:p-10 ${wide ? 'lg:col-span-12' : 'lg:col-span-4'}`}>
+          <aside className="flex flex-col bg-white p-8 md:p-10 lg:col-span-4">
             <h3 className="mb-8 font-sans text-xl font-medium leading-[1.18] tracking-[-0.01em] text-navy md:text-[22px]">
               Contact
             </h3>
-            <dl className={wide ? 'grid grid-cols-1 gap-6 md:grid-cols-3' : 'space-y-6'}>
+            <dl className="space-y-6">
               <div>
                 <dt className="mb-1 text-[12px] font-medium text-gray-500">Email</dt>
                 <dd>
