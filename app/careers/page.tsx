@@ -5,12 +5,14 @@ import ImageBand from '../components/ImageBand';
 import NumberedCard from '../components/NumberedCard';
 import { unsplashSrc } from '../lib/image-utils';
 import { careerOpenings, careerValues, careersContactEmail, gmailApplicationUrl } from '../data/careers';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Careers | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Careers',
   description:
     'Join Keningford Partners and build your career in strategic capital advisory, M&A, and institutional finance.',
-};
+  path: '/careers',
+});
 
 function CheckList({ items }: { items: string[] }) {
   return (

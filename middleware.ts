@@ -1,6 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-
-const SITE_URL = 'https://www.keningfordpartners.com';
+import { SITE_URL } from './app/lib/site';
 
 export function middleware(request: NextRequest) {
   const host = request.headers.get('host') ?? '';

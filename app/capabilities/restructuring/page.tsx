@@ -6,11 +6,13 @@ import Divider from '../../components/Divider';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import CTABlock from '../../components/CTABlock';
 import { unsplashSrc } from '../../lib/image-utils';
+import { pageMetadata } from '../../lib/site';
 
-export const metadata = {
-  title: 'Restructuring | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Restructuring',
   description: 'Strategic restructuring advisory for companies facing operational or financial challenges.',
-};
+  path: '/capabilities/restructuring',
+});
 
 const relatedCapabilities = [
   {

@@ -6,7 +6,8 @@ import JsonLd from '../../components/JsonLd';
 import NewsArticleBody from '../../components/NewsArticleBody';
 import NewsCardImage, { ARTICLE_SIZES } from '../../components/NewsCardImage';
 import { getNewsBySlug, newsItems } from '../../data/news';
-import { newsArticleSchema } from '../../lib/json-ld';
+import { breadcrumbListSchema, newsArticleSchema } from '../../lib/json-ld';
+import { pageMetadata, parseContentDate } from '../../lib/site';
 import type { Metadata } from 'next';
 
 interface NewsArticlePageProps {
@@ -21,25 +22,14 @@ export function generateMetadata({ params }: NewsArticlePageProps): Metadata {
   const article = getNewsBySlug(params.slug);
   if (!article) return { title: 'Article Not Found' };
 
-  const publishedTime = new Date(article.date).toISOString();
-
-  return {
+  return pageMetadata({
     title: article.title,
     description: article.excerpt,
-    openGraph: {
-      type: 'article',
-      publishedTime,
-      title: article.title,
-      description: article.excerpt,
-      images: [article.imageUrl],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: article.title,
-      description: article.excerpt,
-      images: [article.imageUrl],
-    },
-  };
+    path: `/news/${article.slug}`,
+    image: article.imageUrl,
+    type: 'article',
+    publishedTime: parseContentDate(article.date).toISOString(),
+  });
 }
 
 export default function NewsArticlePage({ params }: NewsArticlePageProps) {
@@ -48,8 +38,16 @@ export default function NewsArticlePage({ params }: NewsArticlePageProps) {
 
   return (
     <>
+    <JsonLd data={newsArticleSchema(article)} />
+    <JsonLd
+      data={breadcrumbListSchema([
+        { name: 'Home', path: '/' },
+        { name: 'News', path: '/news' },
+        { name: article.title, path: `/news/${article.slug}` },
+      ])}
+    />
     <section className="bg-white pb-24 pt-32 md:pb-32 md:pt-40">
-      <JsonLd data={newsArticleSchema(article)} />
+
       <div className="container mx-auto px-6 md:px-8">
         <div className="mx-auto max-w-4xl">
           <Breadcrumbs

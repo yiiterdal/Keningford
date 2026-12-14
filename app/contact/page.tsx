@@ -2,11 +2,14 @@ import { Suspense } from 'react';
 import Hero from '../components/Hero';
 import ContactAudienceTabs from '../components/ContactAudienceTabs';
 import { unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Contact | Keningford Partners',
-  description: 'Request a confidential consultation, refer a client, or connect as an institutional investor.',
-};
+export const metadata = pageMetadata({
+  title: 'Contact',
+  description:
+    'Request a confidential consultation with Keningford Partners - schedule a meeting, refer a client, or connect as an institutional investor.',
+  path: '/contact',
+});
 
 export default function ContactPage() {
   return (

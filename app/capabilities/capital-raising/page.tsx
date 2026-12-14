@@ -7,11 +7,13 @@ import Divider from '../../components/Divider';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import CTABlock from '../../components/CTABlock';
 import { unsplashSrc } from '../../lib/image-utils';
+import { pageMetadata } from '../../lib/site';
 
-export const metadata = {
-  title: 'Capital Raising | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Capital Raising',
   description: 'Debt and equity financing solutions for growth, acquisitions, and strategic initiatives.',
-};
+  path: '/capabilities/capital-raising',
+});
 
 const relatedCapabilities = [
   {

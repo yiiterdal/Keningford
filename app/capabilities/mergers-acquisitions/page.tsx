@@ -5,11 +5,13 @@ import CapabilityCard from '../../components/CapabilityCard';
 import Divider from '../../components/Divider';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import { unsplashSrc } from '../../lib/image-utils';
+import { pageMetadata } from '../../lib/site';
 
-export const metadata = {
-  title: 'Mergers & Acquisitions | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Mergers & Acquisitions',
   description: 'Strategic M&A advisory services from deal origination through execution and integration.',
-};
+  path: '/capabilities/mergers-acquisitions',
+});
 
 const relatedCapabilities = [
   {

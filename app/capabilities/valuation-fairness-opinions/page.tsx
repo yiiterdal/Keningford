@@ -6,11 +6,13 @@ import Divider from '../../components/Divider';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import CTABlock from '../../components/CTABlock';
 import { unsplashSrc } from '../../lib/image-utils';
+import { pageMetadata } from '../../lib/site';
 
-export const metadata = {
-  title: 'Valuation & Fairness Opinions | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Valuation & Fairness Opinions',
   description: 'Independent valuation services and fairness opinions for M&A transactions, restructuring, and strategic initiatives.',
-};
+  path: '/capabilities/valuation-fairness-opinions',
+});
 
 const relatedCapabilities = [
   {

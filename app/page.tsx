@@ -3,8 +3,10 @@ import Hero, { DEFAULT_HERO_IMAGE, DEFAULT_HERO_IMAGE_ALT } from './components/H
 import JsonLd from './components/JsonLd';
 import NewsSection from './components/NewsSection';
 import HomeCredentials from './components/HomeCredentials';
+import { homeFaq } from './data/home-faq';
 import { SCHEDULE_HREF } from './lib/scheduling';
-import { financialServiceSchema } from './lib/json-ld';
+import { faqPageSchema, financialServiceSchema } from './lib/json-ld';
+import { pageMetadata } from './lib/site';
 
 const FirmPositioning = dynamic(() => import('./components/FirmPositioning'));
 const CapabilitiesOverview = dynamic(() => import('./components/CapabilitiesOverview'));
@@ -15,16 +17,18 @@ const EngagementFramework = dynamic(() => import('./components/EngagementFramewo
 const HomeFaq = dynamic(() => import('./components/HomeFaq'));
 const HomeCta = dynamic(() => import('./components/HomeCta'));
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Strategic Capital Advisory & Financial Services',
   description:
-    'Partnering with institutional investors and leading companies to deliver customized capital solutions.',
-};
+    'Independent capital advisory for boards, founders, and institutional investors - M&A, capital raising, buy-side origination, and strategic financing.',
+  path: '/',
+});
 
 export default function Home() {
   return (
     <>
       <JsonLd data={financialServiceSchema} />
+      <JsonLd data={faqPageSchema(homeFaq)} />
       <Hero
         eyebrow="Independent Capital Advisory"
         title="Counsel for the decisions that define a company's future."

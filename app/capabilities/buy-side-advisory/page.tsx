@@ -6,12 +6,14 @@ import Divider from '../../components/Divider';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import CTABlock from '../../components/CTABlock';
 import { unsplashSrc } from '../../lib/image-utils';
+import { pageMetadata } from '../../lib/site';
 
-export const metadata = {
-  title: 'Buy-side Advisory & Deal Origination | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Buy-side Advisory & Deal Origination',
   description:
     'Buy-side advisory and proprietary deal origination for institutional investors, family offices, and private equity funds.',
-};
+  path: '/capabilities/buy-side-advisory',
+});
 
 const serviceAreas = [
   {

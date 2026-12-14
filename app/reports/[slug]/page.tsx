@@ -2,11 +2,14 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import HomeCta from '../../components/HomeCta';
+import JsonLd from '../../components/JsonLd';
 import NewsCardImage, { ARTICLE_SIZES } from '../../components/NewsCardImage';
 import ReportDownloadButton from '../../components/ReportDownloadButton';
 import ReportMeta from '../../components/ReportMeta';
 import ReportReader from '../../components/ReportReader';
 import { getReportBySlug, reports } from '../../data/reports';
+import { breadcrumbListSchema, reportArticleSchema } from '../../lib/json-ld';
+import { pageMetadata, parseContentDate } from '../../lib/site';
 import type { Metadata } from 'next';
 
 interface ReportPageProps {
@@ -21,22 +24,14 @@ export function generateMetadata({ params }: ReportPageProps): Metadata {
   const report = getReportBySlug(params.slug);
   if (!report) return { title: 'Report Not Found' };
 
-  return {
+  return pageMetadata({
     title: report.title,
     description: report.excerpt,
-    openGraph: {
-      type: 'article',
-      title: report.title,
-      description: report.excerpt,
-      images: [report.imageUrl],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title: report.title,
-      description: report.excerpt,
-      images: [report.imageUrl],
-    },
-  };
+    path: `/reports/${report.slug}`,
+    image: report.imageUrl,
+    type: 'article',
+    publishedTime: parseContentDate(report.date).toISOString(),
+  });
 }
 
 export default function ReportPage({ params }: ReportPageProps) {
@@ -47,6 +42,14 @@ export default function ReportPage({ params }: ReportPageProps) {
 
   return (
     <>
+      <JsonLd data={reportArticleSchema(report)} />
+      <JsonLd
+        data={breadcrumbListSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Reports', path: '/reports' },
+          { name: report.title, path: `/reports/${report.slug}` },
+        ])}
+      />
       <section className="bg-white pb-24 pt-32 md:pb-32 md:pt-40">
         <div className="container mx-auto px-6 md:px-8">
           <div className="mx-auto max-w-4xl">

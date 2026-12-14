@@ -12,12 +12,14 @@ import { investorGuides } from '../data/investor-guides';
 import { newsItems } from '../data/news';
 import { featuredReportSlug, reports } from '../data/reports';
 import { unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Insights | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Insights',
   description:
-    'Capital markets dashboard, investor guides, market perspectives, and downloadable research from Keningford Partners.',
-};
+    'Capital markets dashboard, investor guides, white papers, and market perspectives for founders, boards, and institutional investors.',
+  path: '/insights',
+});
 
 const featuredGuideSlug = '14-week-growth-round-equity-process-map';
 

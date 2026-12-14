@@ -6,12 +6,13 @@ import ImageBand from '../components/ImageBand';
 import NewsCardImage from '../components/NewsCardImage';
 import { industries } from '../data/industries';
 import { unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Industries | Keningford Partners',
-  description:
-    'Sector coverage across healthcare, biotech and life sciences, energy, software, industrials, and financial services.',
-};
+export const metadata = pageMetadata({
+  title: 'Industries',
+  description: 'Sector-focused capital advisory across technology, healthcare, energy, industrials, and financial services.',
+  path: '/industries',
+});
 
 export default function IndustriesPage() {
   return (

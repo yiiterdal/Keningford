@@ -6,11 +6,13 @@ import Divider from '../../components/Divider';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import CTABlock from '../../components/CTABlock';
 import { unsplashSrc } from '../../lib/image-utils';
+import { pageMetadata } from '../../lib/site';
 
-export const metadata = {
-  title: 'Strategic Advisory | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Strategic Advisory',
   description: 'Customized strategic advisory services to optimize capital efficiency and strategic flexibility.',
-};
+  path: '/capabilities/strategic-advisory',
+});
 
 const relatedCapabilities = [
   {

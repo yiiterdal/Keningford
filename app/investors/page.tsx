@@ -9,12 +9,14 @@ import { recentMandates } from '../data/mandates';
 import { newsItems } from '../data/news';
 import { reports } from '../data/reports';
 import { unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'For Investors | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'For Investors',
   description:
     'Active mandates, market insights, and research for institutional investors.',
-};
+  path: '/investors',
+});
 
 const textLink =
   'inline-flex items-center gap-2 border border-navy/15 bg-white px-6 py-3 text-[13px] font-medium text-navy transition hover:border-navy/30';

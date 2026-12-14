@@ -9,7 +9,8 @@ import ImageBand from '../../../components/ImageBand';
 import JsonLd from '../../../components/JsonLd';
 import { contactEmail } from '../../../data/contact';
 import { getInvestorGuideBySlug, investorGuidePdfUrl, investorGuides } from '../../../data/investor-guides';
-import { faqPageSchema } from '../../../lib/json-ld';
+import { breadcrumbListSchema, faqPageSchema } from '../../../lib/json-ld';
+import { pageMetadata } from '../../../lib/site';
 import type { Metadata } from 'next';
 
 interface GuidePageProps {
@@ -23,7 +24,12 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: GuidePageProps): Metadata {
   const guide = getInvestorGuideBySlug(params.slug);
   if (!guide) return { title: 'Guide Not Found' };
-  return { title: guide.title, description: guide.excerpt };
+  return pageMetadata({
+    title: guide.title,
+    description: guide.excerpt,
+    path: `/insights/guides/${guide.slug}`,
+    image: guide.heroImage,
+  });
 }
 
 export default function InvestorGuidePage({ params }: GuidePageProps) {
@@ -42,6 +48,13 @@ export default function InvestorGuidePage({ params }: GuidePageProps) {
   return (
     <>
       {guide.faq && guide.faq.length > 0 && <JsonLd data={faqPageSchema(guide.faq)} />}
+      <JsonLd
+        data={breadcrumbListSchema([
+          { name: 'Home', path: '/' },
+          { name: 'Insights', path: '/insights' },
+          { name: guide.title, path: `/insights/guides/${guide.slug}` },
+        ])}
+      />
 
       <Hero
         eyebrow={`Investor Guide · ${guide.readTime}`}

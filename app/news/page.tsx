@@ -4,12 +4,13 @@ import HomeSectionHeader from '../components/HomeSectionHeader';
 import NewsListing from '../components/NewsListing';
 import { unsplashSrc } from '../lib/image-utils';
 import { newsItems } from '../data/news';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'News & Insights | Keningford Partners',
-  description:
-    'Latest news, market perspectives, and firm updates from Keningford Partners on capital raising, M&A, and debt advisory.',
-};
+export const metadata = pageMetadata({
+  title: 'News & Insights',
+  description: 'Firm news, market perspectives, and transaction updates from Keningford Partners.',
+  path: '/news',
+});
 
 export default function NewsPage() {
   return (

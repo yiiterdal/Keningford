@@ -1,7 +1,7 @@
 import CookiePolicyContent from '../components/CookiePolicyContent';
 
 export const metadata = {
-  title: 'Privacy & Cookie Policy | Keningford Partners',
+  title: 'Privacy & Cookie Policy',
   description:
     'Clarification text on processing personal data and cookie policy for Keningford Partners LLC.',
 };

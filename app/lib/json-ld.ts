@@ -1,20 +1,20 @@
 import { capabilities } from '../data/capabilities';
-import {
-  contactAddressLine1,
-  contactAddressLine2,
-  contactEmail,
-} from '../data/contact';
+import { contactAddressLine1, contactEmail } from '../data/contact';
+import type { HomeFaqItem } from '../data/home-faq';
 import type { InvestorGuideFaqItem } from '../data/investor-guides';
 import type { NewsItem } from '../data/news';
+import type { ReportItem } from '../data/reports';
+import { SITE_LOGO, SITE_URL, absoluteUrl, parseContentDate } from './site';
 
-const SITE_URL = 'https://www.keningfordpartners.com';
+const logoUrl = absoluteUrl(SITE_LOGO);
 
 export const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'Keningford Partners',
   url: SITE_URL,
-  logo: `${SITE_URL}/images/editorial/global-reach.jpg`,
+  logo: logoUrl,
+  image: logoUrl,
   email: contactEmail,
   address: {
     '@type': 'PostalAddress',
@@ -40,10 +40,19 @@ export const financialServiceSchema = {
   '@type': 'FinancialService',
   name: 'Keningford Partners',
   url: SITE_URL,
+  logo: logoUrl,
   serviceType: capabilities.map((capability) => capability.title),
   areaServed: {
     '@type': 'Country',
     name: 'United States',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: contactAddressLine1,
+    addressLocality: 'New York',
+    addressRegion: 'NY',
+    postalCode: '10016',
+    addressCountry: 'US',
   },
 };
 
@@ -63,7 +72,7 @@ export const personSchema = {
   sameAs: ['https://www.linkedin.com/in/haktan-tuna-yilar-48311a264/'],
 };
 
-export function faqPageSchema(faq: InvestorGuideFaqItem[]) {
+export function faqPageSchema(faq: Array<InvestorGuideFaqItem | HomeFaqItem>) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -79,7 +88,7 @@ export function faqPageSchema(faq: InvestorGuideFaqItem[]) {
 }
 
 export function newsArticleSchema(article: NewsItem) {
-  const datePublished = new Date(article.date).toISOString();
+  const datePublished = parseContentDate(article.date).toISOString();
 
   return {
     '@context': 'https://schema.org',
@@ -101,12 +110,61 @@ export function newsArticleSchema(article: NewsItem) {
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',
-        url: `${SITE_URL}/images/editorial/global-reach.jpg`,
+        url: logoUrl,
       },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `${SITE_URL}/news/${article.slug}`,
     },
+  };
+}
+
+export function reportArticleSchema(report: ReportItem) {
+  const datePublished = parseContentDate(report.date).toISOString();
+  const image = report.imageUrl.startsWith('http')
+    ? report.imageUrl
+    : `${SITE_URL}${report.imageUrl}`;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: report.title,
+    description: report.excerpt,
+    datePublished,
+    articleSection: report.type,
+    wordCount: report.pages ? report.pages * 350 : undefined,
+    image,
+    author: {
+      '@type': 'Organization',
+      name: 'Keningford Partners',
+      url: SITE_URL,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Keningford Partners',
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: logoUrl,
+      },
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `${SITE_URL}/reports/${report.slug}`,
+    },
+  };
+}
+
+export function breadcrumbListSchema(items: Array<{ name: string; path?: string }>) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      ...(item.path ? { item: absoluteUrl(item.path) } : {}),
+    })),
   };
 }

@@ -10,12 +10,14 @@ import TeamGrid from '../components/TeamGrid';
 import { careerPartners } from '../data/careers';
 import { personSchema } from '../lib/json-ld';
 import { IMAGE_QUALITY, unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'About',
   description:
     'Keningford Partners is a New York-based boutique capital advisory firm founded by Tuna Yilar, advising companies and institutional investors on M&A, capital raising, and debt advisory.',
-};
+  path: '/about',
+});
 
 const differentiators = [
   {

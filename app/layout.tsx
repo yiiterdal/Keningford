@@ -6,24 +6,49 @@ import JsonLd from './components/JsonLd';
 import ApolloTracker from './components/ApolloTracker';
 import { inter, playfair } from './fonts';
 import { organizationSchema } from './lib/json-ld';
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from './lib/site';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.keningfordpartners.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Keningford Partners | Strategic Capital Advisory & Financial Services',
-    template: '%s | Keningford Partners',
+    default: `${SITE_NAME} | Strategic Capital Advisory & Financial Services`,
+    template: `%s | ${SITE_NAME}`,
   },
   description:
     'Partnering with institutional investors and leading companies to deliver customized capital solutions. Expert M&A advisory, capital raising, strategic financing, and investor relations services.',
+  applicationName: SITE_NAME,
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  category: 'finance',
   openGraph: {
     type: 'website',
-    siteName: 'Keningford Partners',
-    images: ['/images/og-default.jpg'],
+    locale: 'en_US',
+    siteName: SITE_NAME,
+    title: `${SITE_NAME} | Strategic Capital Advisory & Financial Services`,
+    description:
+      'Partnering with institutional investors and leading companies to deliver customized capital solutions. Expert M&A advisory, capital raising, strategic financing, and investor relations services.',
+    images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: 'summary_large_image',
+    title: `${SITE_NAME} | Strategic Capital Advisory & Financial Services`,
+    description:
+      'Partnering with institutional investors and leading companies to deliver customized capital solutions.',
+    images: [DEFAULT_OG_IMAGE],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
   },
   icons: {
     icon: [
@@ -33,6 +58,7 @@ export const metadata: Metadata = {
     ],
     apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
+  manifest: '/site.webmanifest',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

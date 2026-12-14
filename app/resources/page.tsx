@@ -4,12 +4,14 @@ import HomeSectionHeader from '../components/HomeSectionHeader';
 import ResourceCard from '../components/ResourceCard';
 import { resources } from '../data/resources';
 import { unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Resources | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Resources',
   description:
     'Downloadable checklists, templates, and guides for founders and boards preparing for capital events.',
-};
+  path: '/resources',
+});
 
 export default function ResourcesPage() {
   return (

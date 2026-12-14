@@ -1,11 +1,13 @@
 import JsonLd from '../components/JsonLd';
 import { Eyebrow, FaqList, PAGE_BG, TalkToPersonBand, faqSchema } from '../components/CredentialsBlocks';
 import { companyFacts, companyRegistry, contactChannels, credentialsFaq, verificationSources } from '../data/credentials';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Credentials & Company Information',
   description: `${companyRegistry.legalName} is a Delaware-registered capital advisory firm based in New York. Our company registration, team, and how to verify us independently.`,
-};
+  path: '/credentials',
+});
 
 const dueDiligence = [
   ...verificationSources,

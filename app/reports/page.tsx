@@ -7,12 +7,13 @@ import ReportDownloadButton from '../components/ReportDownloadButton';
 import ReportMeta from '../components/ReportMeta';
 import { IMAGE_SIZES, unsplashSrc } from '../lib/image-utils';
 import { reports } from '../data/reports';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Research Reports | Keningford Partners',
-  description:
-    'Downloadable market outlooks, sector primers, and capital markets reviews from Keningford Partners.',
-};
+export const metadata = pageMetadata({
+  title: 'Research Reports',
+  description: 'Downloadable white papers and market research from Keningford Partners on capital formation, M&A, and sector financing.',
+  path: '/reports',
+});
 
 export default function ReportsPage() {
   return (

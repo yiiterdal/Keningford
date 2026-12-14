@@ -4,12 +4,14 @@ import Hero from '../components/Hero';
 import HomeSectionHeader from '../components/HomeSectionHeader';
 import RaiseReadinessAssessment from '../components/RaiseReadinessAssessment';
 import { unsplashSrc } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Raise Readiness Assessment',
   description:
     'A structured diagnostic to assess whether your company is ready to raise institutional capital.',
-};
+  path: '/raise-readiness',
+});
 
 export default function RaiseReadinessPage() {
   return (

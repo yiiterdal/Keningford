@@ -4,12 +4,14 @@ import EngagementTimeline from '../components/EngagementTimeline';
 import HomeCta from '../components/HomeCta';
 import ImageBand from '../components/ImageBand';
 import { CAPABILITIES_HERO_IMAGE, CAPABILITIES_HERO_IMAGE_ALT } from '../lib/image-utils';
+import { pageMetadata } from '../lib/site';
 
-export const metadata = {
-  title: 'Capabilities | Keningford Partners',
+export const metadata = pageMetadata({
+  title: 'Capabilities',
   description:
     'Strategic capital advisory including M&A, capital raising, buy-side deal origination, strategic advisory, valuation, and restructuring.',
-};
+  path: '/capabilities',
+});
 
 export default function CapabilitiesPage() {
   return (

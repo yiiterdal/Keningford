@@ -5,6 +5,7 @@ import HomeCta from '../../components/HomeCta';
 import HomeSectionHeader from '../../components/HomeSectionHeader';
 import NewsCardImage from '../../components/NewsCardImage';
 import { getIndustryBySlug, industries } from '../../data/industries';
+import { pageMetadata } from '../../lib/site';
 import type { Metadata } from 'next';
 
 interface IndustryPageProps {
@@ -18,7 +19,11 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: IndustryPageProps): Metadata {
   const industry = getIndustryBySlug(params.slug);
   if (!industry) return { title: 'Industry Not Found' };
-  return { title: `${industry.title} | Industries`, description: industry.excerpt };
+  return pageMetadata({
+    title: `${industry.title} Industry Advisory`,
+    description: industry.excerpt,
+    path: `/industries/${industry.slug}`,
+  });
 }
 
 function CheckList({ items }: { items: string[] }) {
