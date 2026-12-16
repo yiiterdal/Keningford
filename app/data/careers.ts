@@ -79,14 +79,14 @@ export const careerPartners: CareerPartner[] = [
   {
     name: 'Kevin Lark',
     title: 'Senior Advisor',
-    bio: 'Senior advisor on strategic mandates, with decades of experience advising boards and management teams.',
+    bio: 'Senior advisor on strategic mandates, with decades of experience advising boards and management teams. Brings judgment on process design, stakeholder alignment, and high-stakes decision support across capital raising and M&A situations.',
     imageUrl: '/images/team/kevin-lark.jpg',
   },
   {
-    name: 'Daria Kyrychenko',
-    title: 'Director, Business Development',
-    bio: 'Leads client development and institutional outreach across North America and Europe.',
-    imageUrl: '/images/team/daria-kyrychenko.jpg',
+    name: 'Mitja Sadar',
+    title: 'Non-Executive Board Member, Structured Debt',
+    bio: 'Specialises in debt capital markets for lending platforms and specialty finance. In senior finance and DCM roles at Grover and Kreditech, raised over USD 1.6bn in debt across forward-flow, warehouse, and venture debt facilities. Managing Partner of Silver Salamander and Edge Launch; at Keningford advises on debt mandates, facility structuring, and lender introductions.',
+    imageUrl: '/images/team/mitja-sadar.jpg',
   },
   {
     name: 'George Dorkhom',
@@ -101,16 +101,22 @@ export const careerPartners: CareerPartner[] = [
     imageUrl: '/images/team/jason-atyabi.jpg',
   },
   {
-    name: 'Mitja Sadar',
-    title: 'Non-Executive Board Member, Structured Debt',
-    bio: 'Specialises in debt capital markets for lending platforms and specialty finance. In senior finance and DCM roles at Grover and Kreditech, raised over USD 1.6bn in debt across forward-flow, warehouse, and venture debt facilities. Managing Partner of Silver Salamander and Edge Launch; at Keningford advises on debt mandates, facility structuring, and lender introductions.',
-    imageUrl: '/images/team/mitja-sadar.jpg',
+    name: 'Daria Kyrychenko',
+    title: 'Director, Business Development',
+    bio: 'Leads client development and institutional outreach across North America and Europe. Builds relationships with founders, sponsors, and capital partners, and helps convert early conversations into structured mandates for the advisory team.',
+    imageUrl: '/images/team/daria-kyrychenko.jpg',
   },
   {
     name: 'Joy Shome',
     title: 'Analyst',
-    bio: "Supports the firm's investment analysis and execution across active mandates, from screening through diligence support.",
+    bio: "Supports the firm's investment analysis and execution across active mandates, from screening and financial modeling through diligence support, materials preparation, and process coordination with senior bankers.",
     imageUrl: '/images/team/joy-shome.jpg',
+  },
+  {
+    name: 'Chris Feldman',
+    title: 'Analyst',
+    bio: 'Supports research and analytical work across active mandates, including company and sector screening, diligence support, and preparation of materials used in investor and board discussions.',
+    imageUrl: '/images/team/chris-feldman.jpg',
   },
 ];
 
