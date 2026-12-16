@@ -10,7 +10,7 @@ export function absoluteUrl(path = '/'): string {
   return `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`;
 }
 
-/** Build page metadata with canonical + Open Graph defaults. Title uses the root template. */
+/** Build page metadata with canonical + Open Graph defaults. Title uses the root template unless absolute. */
 export function pageMetadata({
   title,
   description,
@@ -19,6 +19,7 @@ export function pageMetadata({
   type = 'website',
   publishedTime,
   noIndex,
+  absolute,
 }: {
   title: string;
   description: string;
@@ -27,12 +28,16 @@ export function pageMetadata({
   type?: 'website' | 'article';
   publishedTime?: string;
   noIndex?: boolean;
+  /** Skip the "%s | Keningford Partners" template (use for homepage brand-first title). */
+  absolute?: boolean;
 }): Metadata {
   const url = absoluteUrl(path);
   const ogImage = image || DEFAULT_OG_IMAGE;
+  const resolvedTitle = absolute ? { absolute: title } : title;
+  const ogTitle = absolute || title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
 
   return {
-    title,
+    title: resolvedTitle,
     description,
     alternates: { canonical: url },
     robots: noIndex ? { index: false, follow: false } : undefined,
@@ -40,14 +45,14 @@ export function pageMetadata({
       type,
       url,
       siteName: SITE_NAME,
-      title,
+      title: ogTitle,
       description,
       images: [ogImage],
       ...(publishedTime ? { publishedTime } : {}),
     },
     twitter: {
       card: 'summary_large_image',
-      title,
+      title: ogTitle,
       description,
       images: [ogImage],
     },

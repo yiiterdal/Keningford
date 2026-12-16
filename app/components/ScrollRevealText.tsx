@@ -14,13 +14,12 @@ interface ScrollRevealTextProps {
 /**
  * Reveals a paragraph word by word as it scrolls through the viewport.
  * Reveal starts when the block enters the lower part of the screen and
- * completes once it reaches the upper third, so the whole sentence is
- * readable before it leaves view.
+ * completes by mid-viewport so the full sentence stays readable.
  */
 export default function ScrollRevealText({
   text,
   className = '',
-  dimClass = 'text-navy/20',
+  dimClass = 'text-navy/50',
   activeClass = 'text-navy',
 }: ScrollRevealTextProps) {
   const ref = useRef<HTMLParagraphElement | null>(null);
@@ -41,9 +40,9 @@ export default function ScrollRevealText({
       frame = 0;
       const rect = element.getBoundingClientRect();
       const viewport = window.innerHeight;
-      const start = viewport * 0.85;
-      const end = viewport * 0.3;
-      const travel = start - end + rect.height;
+      const start = viewport * 0.9;
+      const end = viewport * 0.42;
+      const travel = start - end + rect.height * 0.35;
       const next = Math.min(1, Math.max(0, (start - rect.top) / travel));
       setProgress((prev) => (Math.abs(prev - next) > 0.004 ? next : prev));
     };

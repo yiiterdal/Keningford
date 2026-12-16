@@ -164,7 +164,7 @@ export default function Navbar() {
                           <Link
                             href={item.href}
                             onClick={() => setOpenDropdown(null)}
-                            className="block px-5 py-3 text-[13px] font-medium text-white transition-colors hover:bg-white/5"
+                            className="block px-5 py-3 text-[13px] font-normal text-white/70 transition-colors hover:bg-white/5 hover:text-white"
                           >
                             {item.label}
                           </Link>
@@ -174,7 +174,7 @@ export default function Navbar() {
                     <Link
                       href={dropdown.viewAllHref}
                       onClick={() => setOpenDropdown(null)}
-                      className="block border-t border-white/10 px-5 py-3 text-[12px] font-medium text-[#BF9B5F] transition-colors hover:bg-white/5"
+                      className="block border-t border-white/10 px-5 py-3 text-[12px] font-normal text-white/70 transition-colors hover:bg-white/5 hover:text-white"
                     >
                       {dropdown.viewAllLabel}
                     </Link>

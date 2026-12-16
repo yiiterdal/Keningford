@@ -18,10 +18,11 @@ const HomeFaq = dynamic(() => import('./components/HomeFaq'));
 const HomeCta = dynamic(() => import('./components/HomeCta'));
 
 export const metadata = pageMetadata({
-  title: 'Strategic Capital Advisory & Financial Services',
+  title: 'Keningford Partners | Strategic Capital Advisory & Financial Services',
   description:
-    'Independent capital advisory for boards, founders, and institutional investors - M&A, capital raising, buy-side origination, and strategic financing.',
+    'Keningford Partners is an independent capital advisory firm for boards, founders, and institutional investors - M&A, capital raising, buy-side origination, and strategic financing.',
   path: '/',
+  absolute: true,
 });
 
 export default function Home() {
