@@ -114,9 +114,15 @@ export const careerPartners: CareerPartner[] = [
   },
   {
     name: 'Chris Feldman',
-    title: 'Analyst',
-    bio: 'Supports research and analytical work across active mandates, including company and sector screening, diligence support, and preparation of materials used in investor and board discussions.',
+    title: 'Head of Finance & Accounting',
+    bio: 'Leads finance and accounting support across the firm, including reporting, financial controls, and coordination of diligence materials for active capital raising and M&A mandates.',
     imageUrl: '/images/team/chris-feldman.jpg',
+  },
+  {
+    name: 'Randall Decker',
+    title: 'Analyst',
+    bio: 'Supports financial analysis and execution across active mandates, from company screening and model work through diligence support and deal-team coordination with senior bankers.',
+    imageUrl: '/images/team/randall-decker-v3.jpg',
   },
 ];
 

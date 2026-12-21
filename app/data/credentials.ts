@@ -26,6 +26,8 @@ export const companyRegistry = {
 };
 
 export const officialDomain = 'keningfordpartners.com';
+/** Dedicated business-development domain used for outreach by the firm. */
+export const outreachDomain = 'talktokeningford.com';
 
 export interface CompanyFact {
   label: string;
@@ -218,7 +220,11 @@ export const verifyFaq: FaqItem[] = [
   },
   {
     question: 'How do I know a message from Keningford Partners is genuine?',
-    answer: `Genuine communications come from our own channels - emails from addresses ending in @${officialDomain} and our website at ${officialDomain}. If you are ever unsure whether a message is really from us, contact us directly through the website before responding or sharing any information.`,
+    answer: `Genuine communications come from our own channels: emails from @${officialDomain} or from our business-development domain @${outreachDomain}, and our website at ${officialDomain}. If you are ever unsure whether a message is really from us, contact us directly through the website or at ${contactEmail} before responding or sharing any information.`,
+  },
+  {
+    question: `I received an email from @${outreachDomain}. Is that from Keningford Partners?`,
+    answer: `Yes. ${outreachDomain} is a domain operated by Keningford Partners for business-development outreach, including introductions from our Founder and Managing Partner. Our main website remains ${officialDomain}. To confirm a specific message, email ${contactEmail} or use the contact page on our website.`,
   },
   {
     question: 'Will Keningford Partners ever ask me to pay a fee to release or unlock funds?',
@@ -245,6 +251,6 @@ export const redFlags = [
   },
   {
     title: 'Channels that do not match our official ones',
-    description: `Genuine Keningford Partners contact comes from @${officialDomain} addresses and our website. Treat approaches from other domains or unverifiable messaging accounts with caution until you have confirmed them with us directly.`,
+    description: `Genuine Keningford Partners contact comes from @${officialDomain} or @${outreachDomain} addresses and our website at ${officialDomain}. Treat approaches from any other domain, or from unverifiable messaging accounts, with caution until you have confirmed them with us directly.`,
   },
 ];

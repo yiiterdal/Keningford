@@ -1,7 +1,15 @@
 import type { ReactNode } from 'react';
 import JsonLd from '../components/JsonLd';
 import { Breadcrumb, ConfirmApproachBox, Eyebrow, FaqList, PAGE_BG, faqSchema } from '../components/CredentialsBlocks';
-import { companyRegistry, contactChannels, officialDomain, redFlags, verifyFaq, verifyIndex } from '../data/credentials';
+import {
+  companyRegistry,
+  contactChannels,
+  officialDomain,
+  outreachDomain,
+  redFlags,
+  verifyFaq,
+  verifyIndex,
+} from '../data/credentials';
 import { contactAddressFull } from '../data/contact';
 
 export const metadata = {
@@ -89,12 +97,22 @@ export default function VerifyPage() {
 
           <section className="mt-14 border-t border-navy/10 pt-12">
             <H2>Recognizing a genuine Keningford Partners communication</H2>
-            <p className="mt-5 text-base leading-relaxed text-gray-700">
-              Genuine communications from Keningford Partners come from our own channels: emails from @{officialDomain}{' '}
-              addresses and our website at {officialDomain}. If a message claims to be from Keningford Partners but does
-              not match these official channels, or if anything about it feels off, do not act on it - contact us directly
-              through the website to confirm before responding or sharing any information.
-            </p>
+            <div className="mt-5 space-y-5 text-base leading-relaxed text-gray-700">
+              <p>
+                Genuine communications from Keningford Partners come from our own channels: emails from @{officialDomain}{' '}
+                addresses, emails from our business-development domain @{outreachDomain}, and our website at{' '}
+                {officialDomain}. {outreachDomain} is operated by the firm for outreach and introductions. Our main website
+                and client correspondence remain on {officialDomain}.
+              </p>
+              <p>
+                If a message claims to be from Keningford Partners but does not come from one of these domains, or if
+                anything about it feels off, do not act on it - contact us directly through the website or at{' '}
+                <a href={`mailto:${contactChannels.email}`} className="text-navy underline underline-offset-2">
+                  {contactChannels.email}
+                </a>{' '}
+                to confirm before responding or sharing any information.
+              </p>
+            </div>
           </section>
 
           <section className="mt-14 border-t border-navy/10 pt-12">
