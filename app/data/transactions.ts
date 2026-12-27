@@ -16,13 +16,13 @@ export interface Transaction {
   details?: TransactionDetails;
 }
 
-export const transactions: Transaction[] = [
+const transactionRecords: Transaction[] = [
   {
     clientType: 'Operating Business',
     type: 'M&A',
     sector: 'Technology',
     description: 'Technology Platform',
-    value: 'Undisclosed',
+    value: '$800M',
     valueLabel: 'Enterprise Value',
     details: {
       overview:
@@ -40,7 +40,7 @@ export const transactions: Transaction[] = [
     type: 'Capital Raising',
     sector: 'Technology',
     description: 'Vertical Software Platform',
-    value: 'Undisclosed',
+    value: '$150M',
     valueLabel: 'Growth Equity',
     details: {
       overview:
@@ -58,7 +58,7 @@ export const transactions: Transaction[] = [
     type: 'Capital Raising',
     sector: 'Real Estate',
     description: 'Real Estate Portfolio',
-    value: 'Undisclosed',
+    value: '$500M',
     valueLabel: 'Total Financing',
     details: {
       overview:
@@ -76,7 +76,7 @@ export const transactions: Transaction[] = [
     type: 'M&A',
     sector: 'Healthcare',
     description: 'Healthcare Services Platform',
-    value: 'Undisclosed',
+    value: '$800M',
     valueLabel: 'Purchase Price',
     details: {
       overview:
@@ -449,7 +449,406 @@ export const transactions: Transaction[] = [
       role: 'Exclusive financial advisor',
     },
   },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'Facility Digital-Twin Software',
+    value: '$10M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for a facility digital-twin software company in California. Principal experience, October 2025.',
+      highlights: [
+        'Total transaction size $10.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Consumer',
+    description: 'Electric Motorcycle Company',
+    value: '$5M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for an electric motorcycle company in Indonesia. Principal experience, September 2025.',
+      highlights: [
+        'Total transaction size $5.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'Voice AI Platform',
+    value: '$23.8M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for a voice AI platform for enterprise workflows. Principal experience, July 2025.',
+      highlights: [
+        'Total transaction size $23.8M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'Biometric Payment Cards',
+    value: '$8.5M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for a biometric payment card company in Denmark. Principal experience, July 2025.',
+      highlights: [
+        'Total transaction size $8.5M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Healthcare',
+    description: 'AI Skin-Health Platform',
+    value: '$12.5M',
+    valueLabel: 'Series Financing',
+    details: {
+      overview: 'Series financing for an AI skin-health platform. Principal experience, June 2025.',
+      highlights: [
+        'Total transaction size $12.5M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Consumer',
+    description: 'Interactive Content Platform',
+    value: '$20M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for an interactive content platform in San Francisco. Principal experience, April 2025.',
+      highlights: [
+        'Total transaction size $20.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Biotech',
+    description: 'Bio-Based Materials Company',
+    value: '$50M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview: 'Venture growth round for a bio-based materials company. Principal experience, March 2025.',
+      highlights: [
+        'Total transaction size $50.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'AI Application Security',
+    value: '$5M',
+    valueLabel: 'Growth Equity',
+    details: {
+      overview:
+        'Growth equity round for an AI application security company in Singapore. Principal experience, March 2025.',
+      highlights: [
+        'Total transaction size $5.0M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'AI Financial Analytics',
+    value: '$10M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for an AI financial analytics company in Montreal. Principal experience, October 2024.',
+      highlights: [
+        'Total transaction size $10.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'Livestock Data Technology',
+    value: '$15M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for a livestock data technology company in Australia. Principal experience, October 2024.',
+      highlights: [
+        'Total transaction size $15.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Biotech',
+    description: 'Oncology Real-World Data',
+    value: '$5M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for an oncology real-world data company in Boston. Principal experience, August 2024.',
+      highlights: [
+        'Total transaction size $5.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Healthcare',
+    description: 'Prostate MRI Platform',
+    value: '$60.6M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview: 'Venture growth round for an MRI imaging company focused on prostate care. Principal experience, July 2024.',
+      highlights: [
+        'Total transaction size $60.6M, not capital placed by the adviser',
+        'Role: Lead arranger',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Lead arranger',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Capital Raising',
+    sector: 'Industrial',
+    description: 'Gold and Copper Mining',
+    value: '$80M',
+    valueLabel: 'Project Financing',
+    details: {
+      overview: 'Project financing for a gold and copper mining company in Canada. Principal experience.',
+      highlights: [
+        'Total transaction size $80.0M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Biotech',
+    description: 'Plasma Therapeutics',
+    value: '$36.5M',
+    valueLabel: 'Growth Equity',
+    details: {
+      overview: 'Growth equity financing for a plasma therapeutics company in Australia. Principal experience.',
+      highlights: [
+        'Total transaction size $36.5M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'Two-Wheeler Finance',
+    value: '$36M',
+    valueLabel: 'Growth Financing',
+    details: {
+      overview: 'Growth financing for a two-wheeler finance company in India. Principal experience.',
+      highlights: [
+        'Total transaction size $36.0M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'AI Video Platform',
+    value: '$25M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview:
+        'Venture growth round for an AI video and virtual placement company in California. Principal experience.',
+      highlights: [
+        'Total transaction size $25.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'Employee-Benefits Fintech',
+    value: '$10M',
+    valueLabel: 'Debt Financing',
+    details: {
+      overview: 'Debt financing for an employee-benefits fintech company in Indonesia. Principal experience.',
+      highlights: [
+        'Total transaction size $10.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Energy',
+    description: 'Direct Lithium Extraction',
+    value: '$10M',
+    valueLabel: 'Venture Growth Round',
+    details: {
+      overview: 'Venture growth round for a direct lithium extraction company in Israel. Principal experience.',
+      highlights: [
+        'Total transaction size $10.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'Enterprise IT Services',
+    value: '$7M',
+    valueLabel: 'Seed Financing',
+    details: {
+      overview: 'Seed financing for an enterprise IT services company in California. Principal experience.',
+      highlights: [
+        'Total transaction size $7.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'Consumer Credit Platform',
+    value: '$5M',
+    valueLabel: 'Debt Financing',
+    details: {
+      overview: 'Debt financing for a consumer credit platform in Nigeria. Principal experience.',
+      highlights: [
+        'Total transaction size $5.0M, not capital placed by the adviser',
+        'Role: Placement agent',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Placement agent',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Industrial',
+    description: 'Industrial Inkjet Systems',
+    value: '$5M',
+    valueLabel: 'Angel Financing',
+    details: {
+      overview: 'Angel financing for an industrial inkjet systems company in Germany. Principal experience.',
+      highlights: [
+        'Total transaction size $5.0M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Completed at a prior firm; not a Keningford Partners transaction',
+      ],
+      role: 'Advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Biotech',
+    description: 'Biotechnology Series F',
+    value: '$78.8M',
+    valueLabel: 'Series F',
+    details: {
+      overview: 'Series F financing for a biotechnology company. Principal experience, September 2026.',
+      highlights: [
+        'Total transaction size $78.8M, not capital placed by the adviser',
+        'Role: Advisor',
+        'Client identity remains confidential',
+      ],
+      role: 'Advisor',
+    },
+  },
 ];
+
+function publishedSizeMillions(value: string): number | null {
+  const match = value.match(/^\$([0-9]+(?:\.[0-9]+)?)M$/);
+  return match ? Number(match[1]) : null;
+}
+
+export const transactions: Transaction[] = [...transactionRecords].sort((left, right) => {
+  const leftSize = publishedSizeMillions(left.value);
+  const rightSize = publishedSizeMillions(right.value);
+
+  if (leftSize !== null && rightSize !== null) return rightSize - leftSize;
+  if (leftSize !== null) return -1;
+  if (rightSize !== null) return 1;
+  return 0;
+});
 
 export const transactionSectors = [
   'All',

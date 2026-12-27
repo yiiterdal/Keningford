@@ -8,7 +8,7 @@ import { pageMetadata } from '../lib/site';
 export const metadata = pageMetadata({
   title: 'Transactions',
   description:
-    'Representative M&A, capital raising, strategic advisory, and restructuring engagements. Client names and deal values are not disclosed.',
+    'Representative M&A, capital raising, strategic advisory, and restructuring engagements. Client names are not disclosed. Selected mandate sizes are shown where they can be published.',
   path: '/transactions',
 });
 
@@ -18,7 +18,7 @@ export default function TransactionsPage() {
       <Hero
         eyebrow="Transactions"
         title="Representative transactions."
-        subtitle="Anonymous, confidential mandates across M&A, capital raising, strategic advisory, and restructuring. Client names and values are not disclosed."
+        subtitle="Anonymous mandates across M&A, capital raising, strategic advisory, and restructuring. Client names are not disclosed. Selected sizes are shown where they can be published."
         imageUrl="/images/editorial/manhattan-skyline-hero.jpg"
         imageAlt="Manhattan skyline and the East River at dusk"
       />
@@ -27,9 +27,10 @@ export default function TransactionsPage() {
         <div className="container mx-auto px-6 md:px-8">
           <TransactionsGrid transactions={transactions} />
           <p className="mt-14 max-w-3xl text-xs leading-relaxed text-gray-500">
-            All transactions shown are anonymized. Client identities, counterparties, and deal values remain confidential
-            unless a client has expressly authorized public disclosure. Engagements may be completed, in progress, or
-            confidential across Keningford Partners and affiliated advisors.
+            All transactions shown are anonymized. Client identities and counterparties remain confidential. Sizes are
+            shown only where they can be published; other mandate values remain confidential. Cards described as principal
+            experience were completed by the Managing Partner at a prior firm and were not executed by Keningford
+            Partners. Those amounts are total transaction size, not capital placed by the adviser.
           </p>
         </div>
       </section>
@@ -39,7 +40,7 @@ export default function TransactionsPage() {
         imageAlt="Office towers with illuminated windows at night"
         pill="Track Record"
         title="Sell-side, capital raising, strategic, and restructuring mandates across sectors."
-        description="Client names and transaction values are confidential. Details are shared only under NDA with qualified counterparties."
+        description="Client names are confidential. Mandate details beyond the published size are shared only under NDA with qualified counterparties."
         primaryCta={{ label: 'Discuss a mandate →', href: '/contact' }}
         secondaryCta={{ label: 'Our capabilities', href: '/capabilities' }}
       />
