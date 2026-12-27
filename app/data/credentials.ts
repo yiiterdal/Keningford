@@ -20,7 +20,6 @@ export const companyRegistry = {
   jurisdiction: 'State of Delaware, United States',
   registeredOffice: '8 The Green, Suite B, Dover, Delaware, USA',
   delawareFileNumber: '',
-  formationYear: '',
   lei: '',
   duns: '',
 };
@@ -56,15 +55,6 @@ export const companyFacts: CompanyFact[] = [
           value: companyRegistry.lei,
           note: 'Global LEI. View the public record.',
           href: `https://search.gleif.org/#/record/${companyRegistry.lei}`,
-        },
-      ]
-    : []),
-  ...(companyRegistry.formationYear
-    ? [
-        {
-          label: 'Established',
-          value: companyRegistry.formationYear,
-          note: `${companyRegistry.legalName} formed in ${companyRegistry.formationYear}.`,
         },
       ]
     : []),
@@ -168,9 +158,7 @@ export interface FaqItem {
 export const credentialsFaq: FaqItem[] = [
   {
     question: 'Where is Keningford Partners registered?',
-    answer: `Its legal entity, ${companyRegistry.legalName}, is registered in the State of Delaware, United States, with the Delaware Division of Corporations${
-      companyRegistry.formationYear ? `, formed in ${companyRegistry.formationYear}` : ''
-    }. You can verify it independently on the public Delaware entity register. We have a named, public leadership team advising on capital-raising and M&A mandates.`,
+    answer: `Its legal entity, ${companyRegistry.legalName}, is registered in the State of Delaware, United States, with the Delaware Division of Corporations. You can verify it independently on the public Delaware entity register. We have a named, public leadership team advising on capital-raising and M&A mandates.`,
   },
   {
     question: 'What does Keningford Partners do?',

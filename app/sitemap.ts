@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { route: '/about' },
       { route: '/capabilities' },
       { route: '/industries' },
+      { route: '/transactions' },
       { route: '/insights' },
       { route: '/investors' },
       { route: '/resources' },

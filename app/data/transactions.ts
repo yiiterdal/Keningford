@@ -161,6 +161,294 @@ export const transactions: Transaction[] = [
       role: 'Restructuring advisory',
     },
   },
+  {
+    clientType: 'Operating Business',
+    type: 'Capital Raising',
+    sector: 'Healthcare',
+    description: 'Outpatient Facilities Platform',
+    value: 'Undisclosed',
+    valueLabel: 'Growth Equity',
+    details: {
+      overview:
+        'Growth equity and add-on financing for an outpatient facilities platform consolidating complementary sites.',
+      highlights: [
+        'Investor materials on site economics, payer mix, and integration capacity',
+        'Outreach to healthcare-focused growth equity investors and strategic partners',
+        'Financing structured to support further acquisitions',
+      ],
+      role: 'Capital raise advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'M&A',
+    sector: 'Healthcare',
+    description: 'Behavioral Health Platform',
+    value: 'Confidential',
+    valueLabel: 'Enterprise Value',
+    details: {
+      overview:
+        'Sell-side advisory for a behavioral health platform in a process with strategic buyer competition.',
+      highlights: [
+        'Buyer mapping across strategic acquirers and financial sponsors',
+        'Positioning of clinical footprint, referral sources, and growth capacity',
+        'Management presentations and negotiation of transaction terms',
+      ],
+      role: 'Exclusive financial advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Capital Raising',
+    sector: 'Healthcare',
+    description: 'Healthcare Services Refinancing',
+    value: 'Confidential',
+    valueLabel: 'Debt Advisory',
+    details: {
+      overview:
+        'Debt advisory for a multi-site healthcare services platform evaluating refinancing options and covenant flexibility ahead of growth acquisitions.',
+      highlights: [
+        'Review of existing facilities, covenants, and near-term amortization',
+        'Lender discussions on refinancing structure and acquisition capacity',
+        'Client identity and financing size remain confidential',
+      ],
+      role: 'Debt advisory',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Biotech',
+    description: 'Therapeutics Company',
+    value: 'Undisclosed',
+    valueLabel: 'Series B',
+    details: {
+      overview:
+        'Institutional Series B process for a growth-stage therapeutics company preparing for the next development milestones.',
+      highlights: [
+        'Investor mapping across specialist healthcare funds and strategic capital',
+        'Materials covering the regulatory path, capital plan, and use of proceeds',
+        'Process coordination through investor meetings and term discussions',
+      ],
+      role: 'Capital raise advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Strategic Advisory',
+    sector: 'Biotech',
+    description: 'Life Sciences Tools Business',
+    value: 'Undisclosed',
+    valueLabel: 'Strategic Investment',
+    details: {
+      overview:
+        'Strategic partnership and minority investment process for a life sciences tools business.',
+      highlights: [
+        'Counterparty mapping across strategic partners and specialist investors',
+        'Assessment of partnership structure alongside a minority equity investment',
+        'Support on process materials, meetings, and commercial terms',
+      ],
+      role: 'Strategic advisory',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Capital Raising',
+    sector: 'Energy',
+    description: 'Renewable Energy Platform',
+    value: 'Undisclosed',
+    valueLabel: 'Project Financing',
+    details: {
+      overview:
+        'Senior debt and project financing for a renewable energy platform with contracted cash flows.',
+      highlights: [
+        'Financing materials on asset quality, offtake, and execution risk',
+        'Outreach to infrastructure lenders and credit funds',
+        'Structuring support through term discussions and lender diligence',
+      ],
+      role: 'Debt advisory',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'M&A',
+    sector: 'Energy',
+    description: 'Energy Infrastructure Carve-Out',
+    value: 'Undisclosed',
+    valueLabel: 'Enterprise Value',
+    details: {
+      overview:
+        'Sell-side advisory for an energy infrastructure carve-out separated from a larger operating group.',
+      highlights: [
+        'Preparation of standalone financials and separation materials',
+        'Outreach to infrastructure funds and strategic buyers',
+        'Process management through diligence and negotiation',
+      ],
+      role: 'Exclusive financial advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Technology',
+    description: 'Workflow Software Company',
+    value: 'Undisclosed',
+    valueLabel: 'Minority Recapitalization',
+    details: {
+      overview:
+        'Minority recapitalization for a workflow software company seeking growth capital while preserving founder control.',
+      highlights: [
+        'Positioning of retention, workflow depth, and capital needs',
+        'Targeted outreach to growth equity and minority investors',
+        'Negotiation support on valuation, governance, and liquidity terms',
+      ],
+      role: 'Exclusive financial advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Capital Raising',
+    sector: 'Industrial',
+    description: 'Business Services Platform',
+    value: 'Undisclosed',
+    valueLabel: 'Acquisition Financing',
+    details: {
+      overview:
+        'Add-on acquisition financing for a business services platform pursuing tuck-in growth.',
+      highlights: [
+        'Financing case for the target, synergies, and combined leverage',
+        'Discussions with existing and new lenders on facility capacity',
+        'Coordination with the sponsor on timing and closing conditions',
+      ],
+      role: 'Debt advisory',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'M&A',
+    sector: 'Industrial',
+    description: 'Specialty Manufacturer',
+    value: 'Undisclosed',
+    valueLabel: 'Enterprise Value',
+    details: {
+      overview:
+        'Sell-side process for a specialty manufacturer evaluating a sale to strategic or financial buyers.',
+      highlights: [
+        'Preparation of the equity story, information memorandum, and data room',
+        'Outreach across strategic buyers and industrial sponsors',
+        'Management meetings, diligence support, and negotiation of terms',
+      ],
+      role: 'Exclusive financial advisor',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'Specialty Finance Platform',
+    value: 'Undisclosed',
+    valueLabel: 'Growth Equity',
+    details: {
+      overview:
+        'Growth equity round for a specialty finance platform seeking institutional capital to scale origination.',
+      highlights: [
+        'Investor materials on underwriting, funding sources, and regulatory structure',
+        'Outreach to specialist financial-services investors',
+        'Process support through meetings, diligence, and term discussions',
+      ],
+      role: 'Capital raise advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Strategic Advisory',
+    sector: 'Financial Services',
+    description: 'Fintech Infrastructure',
+    value: 'Confidential',
+    valueLabel: 'Strategic Partnership',
+    details: {
+      overview:
+        'Strategic partnership process for a fintech infrastructure business evaluating distribution and technology counterparties.',
+      highlights: [
+        'Counterparty mapping across banks, processors, and strategic investors',
+        'Assessment of partnership structures against a full sale',
+        'Confidential outreach and support through commercial discussions',
+      ],
+      role: 'Strategic advisory',
+    },
+  },
+  {
+    clientType: 'Growth Company',
+    type: 'Capital Raising',
+    sector: 'Energy',
+    description: 'Transition Technology Company',
+    value: 'Undisclosed',
+    valueLabel: 'Series B',
+    details: {
+      overview:
+        'Series B growth equity process for a transition technology company scaling commercial deployment.',
+      highlights: [
+        'Investor materials on technology readiness, customer pipeline, and use of proceeds',
+        'Outreach to energy-transition and growth equity investors',
+        'Process support through meetings, diligence, and term discussions',
+      ],
+      role: 'Capital raise advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'Capital Raising',
+    sector: 'Financial Services',
+    description: 'Asset Manager',
+    value: 'Confidential',
+    valueLabel: 'Fund Placement',
+    details: {
+      overview:
+        'Fund placement and anchor strategy for an asset manager raising institutional capital for a differentiated strategy.',
+      highlights: [
+        'Investor mapping across institutions, family offices, and anchor prospects',
+        'Materials covering strategy, track record presentation, and terms',
+        'Client identity and raise size remain confidential',
+      ],
+      role: 'Capital raise advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'M&A',
+    sector: 'Real Estate',
+    description: 'Real Estate Services Business',
+    value: 'Undisclosed',
+    valueLabel: 'Enterprise Value',
+    details: {
+      overview:
+        'Sell-side advisory for a real estate services business evaluating a sale to strategic or financial buyers.',
+      highlights: [
+        'Preparation of financial materials and the buyer universe',
+        'Outreach to strategic acquirers and real estate investors',
+        'Management meetings, diligence support, and negotiation of terms',
+      ],
+      role: 'Exclusive financial advisor',
+    },
+  },
+  {
+    clientType: 'Operating Business',
+    type: 'M&A',
+    sector: 'Consumer',
+    description: 'Consumer Brand',
+    value: 'Confidential',
+    valueLabel: 'Enterprise Value',
+    details: {
+      overview:
+        'Sell-side process for a consumer brand considering a sale while assessing partial liquidity alternatives.',
+      highlights: [
+        'Positioning of brand, distribution, and margin profile for buyers',
+        'Confidential outreach to strategic acquirers and consumer sponsors',
+        'Support through management presentations and transaction terms',
+      ],
+      role: 'Exclusive financial advisor',
+    },
+  },
 ];
 
 export const transactionSectors = [
